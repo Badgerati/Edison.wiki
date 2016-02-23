@@ -5,7 +5,7 @@ Many features, such as Attributes, are similar to other test frameworks for a mo
 
 
 Features
-========
+--------
 
 * Framework with Attributes and Assert class for writing unit/integration tests.
 * Can run tests in parallel.
@@ -16,7 +16,7 @@ Features
 
 
 Bugs and Feature Requests
-=========================
+-------------------------
 
 For any bugs you may find or features you wish to request, please create an [issue](https://github.com/Badgerati/Edison/issues "Issues") in GitHub.
 
