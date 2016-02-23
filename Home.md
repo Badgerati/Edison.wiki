@@ -22,6 +22,6 @@ For any bugs you may find or features you wish to request, please create an [iss
 
 
 License
-=======
+-------
 
 Edison is completely open sourced and free under the MIT License.
