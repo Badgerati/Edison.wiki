@@ -1,3 +1,5 @@
+Note: To use the Edison test features, you will need to reference the `Edison.Framework.dll` library in your project.
+
 ## Tests and TestFixtures
 
 Writing tests in Edison is simple.
