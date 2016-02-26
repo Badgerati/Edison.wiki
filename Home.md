@@ -23,6 +23,12 @@ You can now install Edison using [Chocolatey](https://chocolatey.org/packages/ed
 choco install edison
 ```
 
+Also with [NuGet](https://www.nuget.org/packages/Edison.Framework "NuGet") as well:
+
+```bash
+Install-Package Edison.Framework
+```
+
 Bugs and Feature Requests
 -------------------------
 
