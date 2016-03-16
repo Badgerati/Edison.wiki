@@ -1,5 +1,8 @@
 Note: To use the Edison test features, you will need to reference the `Edison.Framework.dll` library in your project. You can do this by either referencing the dll after installing via Chocolatey, or you can reference the library via NuGet.
 
+* [Tests and TestFixtures](## Tests and TestFixtures)
+* [Setup and Teardown](## Setup and Teardown)
+
 ## Tests and TestFixtures
 
 Writing tests in Edison is simple.
