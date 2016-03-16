@@ -1,7 +1,8 @@
 Note: To use the Edison test features, you will need to reference the `Edison.Framework.dll` library in your project. You can do this by either referencing the dll after installing via Chocolatey, or you can reference the library via NuGet.
 
 * [Tests and TestFixtures](#tests-and-testfixtures)
-* [Setup and Teardown](#setup-and-teardown)
+* [Test Setup and Teardown](#test-setup-and-teardown)
+* [Fixture Setup and Teardown](#fixture-setup-and-teardown)
 
 ## Tests and TestFixtures
 
@@ -54,7 +55,7 @@ public class BasicTest
 You now have a test that is ready to be run. If the assert passes, then the test will pass. However if the assert fails, then the test will also fail and the error message `"Oh noes, they aren't equal!"` will be displayed. To run tests, see the Console or GUI sections.
 
 
-## Setup and Teardown
+## Test Setup and Teardown
 
 When you're running tests, it might be necessary to have some initial setup logic that every test needs. Conversely there may also be some teardown/cleanup logic that every test needs to run after completing regardless if success or fail.
 
@@ -88,6 +89,51 @@ public class BasicTest
     public void Teardown()
     {
         // any logic here will be called after every test runs in this fixture
+    }
+
+    [Test]
+    public void EqualityTest()
+    {
+        AssertFactory.Instance.AreEqual(1 + 1, 2, "Oh noes, they aren't equal!");
+    }
+}
+```
+
+
+## Fixture Setup and Teardown
+
+Like when running tests, it might be necessary to have some initial setup logic that needs to run at the start of a fixture. Conversely there may also be some teardown/cleanup logic that a fixture needs to run after all of its tests have completed.
+
+To run some setup logic at the start of a fixture you can use the `[TestFixtureSetup]` attribute. Any logic within this method will be run once at the start of a fixture run:
+
+```c#
+[TestFixture]
+public class BasicTest
+{
+    [TestFixtureSetup]
+    public void TestFixtureSetup()
+    {
+        // any logic here will be called once at the start of the fixture
+    }
+
+    [Test]
+    public void EqualityTest()
+    {
+        AssertFactory.Instance.AreEqual(1 + 1, 2, "Oh noes, they aren't equal!");
+    }
+}
+```
+
+To run some teardown logic after every test has completed can use the `[TestFixtureTeardown]` attribute. Any logic within this method will be run once, after all tests have completed:
+
+```c#
+[TestFixture]
+public class BasicTest
+{
+    [TestFixtureTeardown]
+    public void TestFixtureTeardown()
+    {
+        // any logic here will be called once, after all tests have completed in this fixture
     }
 
     [Test]
