@@ -1,20 +1,18 @@
 This page is a run-down of all the attributes within the `Edison.Framework` library. There will be a quick description of each, and then a simple example.
 
-This page is a run-down of all the attributes within the `Edison.Framework` library. There will be a quick description of each, and then a simple example.
-
-* [Author](#Author)
-* [Category](#Category)
-* [Concurrency](#Concurrency)
-* [Description](#Description)
-* [ExpectedException](#ExpectedException)
-* [Ignore](#Ignore)
-* [ParallelRepeat](#ParallelRepeat)
-* [ParallelTestCase](#ParallelTestCase)
-* [Repeat](#Repeat)
-* [SetupFixture](#SetupFixture)
-* [Suite](#Suite)
-* [TestCase](#TestCase)
-* [Version](#Version)
+* [Author](#author)
+* [Category](#category)
+* [Concurrency](#concurrency)
+* [Description](#description)
+* [ExpectedException](#expectedexception)
+* [Ignore](#ignore)
+* [ParallelRepeat](#parallelrepeat)
+* [ParallelTestCase](#paralleltestcase)
+* [Repeat](#repeat)
+* [SetupFixture](#setupfixture)
+* [Suite](#suite)
+* [TestCase](#testcase)
+* [Version](#version)
 
 ## Author
 Usage: Methods, Classes
@@ -82,7 +80,7 @@ public void SomeTest()
 }
 ```
 
-## Expected Exception
+## ExpectedException
 Usage: Methods
 Multiple: No
 
@@ -114,7 +112,7 @@ public void SomeTest()
 }
 ```
 
-## Parallel Repeat
+## ParallelRepeat
 Usage: Methods
 Multiple: No
 
