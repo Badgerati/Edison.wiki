@@ -13,6 +13,7 @@ Features
 * Ability to send test results, in real-time, to a URL for later analysis.
 * Console application from which to run your tests.
 * GUI for a more visual look on running tests.
+* Ability to re-run tests that have failed, for ones that may pass if run seconds later.
 
 Installing Edison
 -----------------
@@ -23,7 +24,7 @@ You can now install Edison using [Chocolatey](https://chocolatey.org/packages/ed
 choco install edison
 ```
 
-Also with [NuGet](https://www.nuget.org/packages/Edison.Framework "NuGet") as well:
+Also you can install the main framework with [NuGet](https://www.nuget.org/packages/Edison.Framework "NuGet") as well:
 
 ```bash
 Install-Package Edison.Framework
@@ -38,4 +39,4 @@ For any bugs you may find or features you wish to request, please create an [iss
 License
 -------
 
-Edison is completely open sourced and free under the MIT License.
+Edison is completely open sourced and free under the MIT [License](https://github.com/Badgerati/Edison/blob/master/LICENSE.txt "License").
