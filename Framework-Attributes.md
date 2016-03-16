@@ -15,7 +15,7 @@ This page is a run-down of all the attributes within the `Edison.Framework` libr
 * [Version](#version)
 
 ## Author
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: Yes
 
 This attribute allows you to specify the author(s) of the test. This could be left as the original author, or updated to include additional author attributes for the person who last modified the test.
@@ -33,7 +33,7 @@ public void SomeTest()
 ```
 
 ## Category
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: Yes
 
 This allows you to specify the categories for a test or fixture. This is useful for specifying what type of logic your test might be being run against. Categories can later be included/excluded whne running tests.
@@ -49,7 +49,7 @@ public void SomeTest()
 ```
 
 ## Concurrency
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: No
 
 Using this attribute allows you to specify the concurrency of a test or a fixture. If the attribute is omitted from a fixture then the default concurrency is Parallel. Conversely if it's omitted from a test, then the default concurrency is the concurrency of its parent fixture.
@@ -66,7 +66,7 @@ public void SomeTest()
 ```
 
 ## Description
-Usage: Method, Classes
+Usage: Method, Classes  
 Multiple: No
 
 Using this attribute allows you to specify a short description as to what your test or fixture is doing.
@@ -81,7 +81,7 @@ public void SomeTest()
 ```
 
 ## ExpectedException
-Usage: Methods
+Usage: Methods  
 Multiple: No
 
 This attribute allows you to sepcify an expected exception that your test may throw while running. If the exception thrown matches the expected one then the test passes.
@@ -98,7 +98,7 @@ public void SomeTest()
 ```
 
 ## Ignore
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: No
 
 This attribute allows you to specify whether a test or fixture should be ignored. An ignored test or fixture will not be run when running tests. You are also able to specify a reason as to why the test or fixture is ignored.
@@ -113,7 +113,7 @@ public void SomeTest()
 ```
 
 ## ParallelRepeat
-Usage: Methods
+Usage: Methods  
 Multiple: No
 
 Using this attribute allows you to run a test, or a fixture, multiple times in parallel.
@@ -128,7 +128,7 @@ public void SomeTest()
 ```
 
 ## ParallelTestCase
-Usage: Methods
+Usage: Methods  
 Multiple: Yes
 
 This attribute allows you to specify mutliple test cases that your test should be run using, except it will run them all in parallel. You specify the parameters for the test within the attribute, and Edison will inject them into your test. The parameters for a test case must be constant values.
@@ -145,7 +145,7 @@ public void SomeTest(string str, int value, bool flag)
 ```
 
 ## Repeat
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: No
 
 Using this attribute allows you to run a test, or a fixture, multiple times.
@@ -160,7 +160,7 @@ public void SomeTest()
 ```
 
 ## SetupFixture
-Usage: Classes
+Usage: Classes  
 Multiple: No
 
 This attribute allows you to specify a class, that contains a setup and teardown process, which should be run before all fixtures and after all fixtures. So this could be for initial setup from configuration files, or for final teardown of a database once everything has completed.
@@ -184,7 +184,7 @@ public class GlobalSetupFixture
 ```
 
 ## Suite
-Usages: Classes
+Usages: Classes  
 Multiple: Yes
 
 Using this attribute is a little similar to using a Category attribute. The only difference is that it can only be applied to classes, and not methods.
@@ -202,7 +202,7 @@ public class SomeFixture
 ```
 
 ## TestCase
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: Yes
 
 This attribute allows you to specify mutliple test cases that your test should be run using. You specify the parameters for the test within the attribute, and Edison will inject them into your test. The parameters for a test case must be constant values.
@@ -219,7 +219,7 @@ public void SomeTest(string str, int value, bool flag)
 ```
 
 ## Version
-Usage: Methods, Classes
+Usage: Methods, Classes  
 Multiple: No
 
 This attribute allows you to specify the current version of a test. This could be an iteratable count of the number of times the test has been updated, or the ticket number that last caused the test to be updated.
