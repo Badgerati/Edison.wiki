@@ -116,7 +116,7 @@ public void SomeTest()
 Usage: Methods  
 Multiple: No
 
-Using this attribute allows you to run a test, or a fixture, multiple times in parallel.
+Using this attribute allows you to run a test multiple times in parallel.
 
 ```c#
 [Test]
