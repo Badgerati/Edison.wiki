@@ -3,13 +3,13 @@
 * [Threading and Parallelism](#threading-and-parallelism)
 * [Console and File Output](#console-and-file-output)
 
-### Installing
+## Installing
 To run the tests via the console, you will need the `Edison.Console.exe` application. This can be obtained either by:
 
-* Downloading the binaries from the [releases](https://github.com/Badgerati/Edison/releases)
+* Installing from NuGet: `Install-Package Edison.Console`
 * Installing Edison via Chocolaty: `choco install edison`
 
-### Basic Example
+## Basic Example
 To run tests you need to pass in the test assembly to the Edison console application. To pass an assembly, you use the `--a` flag:
 
 ```bash
@@ -24,7 +24,7 @@ To run multiple assemblies, simple pass a list of comma-separated assemblies to 
 .\Edison.Console.exe --a path\to\some\tests.dll, path\to\some\other_tests.dll
 ```
 
-### Threading and Parallelism
+## Threading and Parallelism
 One of the perks of Edison is that you are able to run fixtures and tests in parallel - even down to repeats and test cases (for tests only).
 
 Threading is split up into threads for fixtures and tests, so you are able to run fixtures in parallel whilst leaving tests to run sequentially. The flags to use are `--ft` (Fixtures Threads) and `--tt` (Test Threads), and the values passed are the number of threads to run fixtures/tests on. The default value for each is 1 so they run sequentially by default.
@@ -41,7 +41,16 @@ Or if you'd rather run you tests in parallel on 5 threads also, you can use:
 .\Edison.Console.exe --a path\to\some\tests.dll --ft 3 --tt 5
 ```
 
-### Console and File Output
+## Console and File Output
+Supported output types:
+
+* Xml
+* Json
+* Csv
+* Txt
+* Dot
+* None
+
 By default all console output is in plain text, and all file output is in JSON format. However, Edison also supports XML and CSV formats for console and file output. Furthermore, Edison also supports the formats "Dot" and "None" for console output.
 
 * Dot format output a quick overview of test results to the console. Such as a "." for success, "F" for fail and "E" for error.
