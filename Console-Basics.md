@@ -1,5 +1,6 @@
 * [Installing](#installing)
 * [Basic Example](#basic-example)
+* [Exit Codes](#exit-codes)
 * [Threading and Parallelism](#threading-and-parallelism)
 * [Console and File Output](#console-and-file-output)
 
@@ -23,6 +24,17 @@ To run multiple assemblies, simple pass a list of comma-separated assemblies to 
 ```bash
 .\Edison.Console.exe --a path\to\some\tests.dll, path\to\some\other_tests.dll
 ```
+
+## Exit Codes
+When running the Edison console application, on exit there are success/failure codes that are returned. Below is a list of all the codes, and what they mean:
+
+| Code | Description |
+| ---- | ----------- |
+| 0 | Tests and console all ran successfully |
+| 1 | Some of the tests failed/errored |
+| 2 | Full validation of the arguments passed has failed |
+| 3 | The raw arguments from the console are incorrect |
+| -1 | An unknown error has occurred |
 
 ## Threading and Parallelism
 One of the perks of Edison is that you are able to run fixtures and tests in parallel - even down to repeats and test cases (for tests only).
