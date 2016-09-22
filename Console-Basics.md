@@ -60,6 +60,8 @@ Supported output types:
 * Json
 * Csv
 * Txt
+* Html
+* Markdown
 * Dot
 * None
 

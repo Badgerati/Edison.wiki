@@ -6,7 +6,7 @@ If no arguments are passed, and an Edisonfile doesn't exist then the app will re
 | Console Arguments | Type | Summary | Default | Possible Value |
 | ----------------- | ---- | ------- | ------- | -------------- |
 | --a | string list | Assembly paths | - | - |
-| --cot | string | Console output type | Txt | Xml, Json, Txt, Csv, Dot, None |
+| --cot | string | Console output type | Txt | Xml, Json, Txt, Csv, Html, Markdown, Dot, None |
 | --dco | boolean | Disable Console Output | false | - |
 | --dfo | boolean | Disable File Output | false | - |
 | --dto | boolean | Disable Test Output | false | - |
@@ -17,7 +17,7 @@ If no arguments are passed, and an Edisonfile doesn't exist then the app will re
 | --tid | string | Unique test run ID | - | - |
 | --od | string | Output Directory | - | - |
 | --of | string | Output File name | ResultFile | - | - |
-| --ot | string | Output file Type | Json | Xml, Json, Txt, Csv, Dot, None |
+| --ot | string | Output file Type | Json | Xml, Json, Txt, Csv, Html, Markdown, Dot, None |
 | --t | string list | Tests to run | - | - |
 | --tt | integer | Threads to run tests across | 1 | - |
 | --url | string | URL to send test results | - | - |
