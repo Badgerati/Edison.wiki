@@ -26,4 +26,5 @@ If no arguments are passed, and an Edisonfile doesn't exist then the app will re
 | --s | string | Suite of tests to run | - | - |
 | --sln | string | Solution file to extract assemblies | - | - |
 | --sconfig | string | Solution build configuration | Debug | - |
+| --slack | string | Slack token to send test results | - | - |
 | --ef | string | Edisonfile name/path | ./Edisonfile | - |

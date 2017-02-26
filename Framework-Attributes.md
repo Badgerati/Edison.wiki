@@ -10,6 +10,7 @@ This page is a run-down of all the attributes within the `Edison.Framework` libr
 * [ParallelTestCase](#paralleltestcase)
 * [Repeat](#repeat)
 * [SetupFixture](#setupfixture)
+* [Slack](#slack)
 * [Suite](#suite)
 * [TestCase](#testcase)
 * [Version](#version)
@@ -180,6 +181,22 @@ public class GlobalSetupFixture
     {
         // teardown logic
     }
+}
+```
+
+## Slack
+Usages: Methods
+Multiple: No
+
+This attribute allows you to specify a channel, or user, in Slack to which Edison should send the result of specific tests.
+Only tests with this attribute will be posted to Slack, and eyou can also filter which result types should be sent: Success only, Failures only (default), or Any.
+
+```c#
+[Test]
+[Slack("SomeChannel", SlackTestResult = SlackTestResultType.Any)]
+public class SomeTest()
+{
+    // Test logic
 }
 ```
 

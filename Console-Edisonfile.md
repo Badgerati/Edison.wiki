@@ -49,3 +49,4 @@ Each key-value pair you can specify in the Edisonfile directly corresponds to on
 | suite | --s | string |
 | solution | --sln | string |
 | solution_config | --sconfig | string |
+| slack_token | --slack | string |

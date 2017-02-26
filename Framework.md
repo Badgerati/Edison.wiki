@@ -1,3 +1,9 @@
+# TestDriven.NET
+Edison can be used with TestDriven.NET. To do this, instead of installing the `Edison.Framework` from NuGet install the `Edison.TestDriven` package from NuGet.
+Then you'll need to manually add a reference to the `Edison.Framework.dll` within the `Edison.TestDriven\tools` directory of the project's NuGet packages directory.
+Now you can `Right-click > Run Test(s)` with TestDriven.NET on tests using Edison.
+
+# Look and Feel
 Using Edison is very similar to other test frameworks. You have a `[Test]` Attribute with varying other Attributes to create your tests. An example would be:
 
 ```C#
