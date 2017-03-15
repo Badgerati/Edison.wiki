@@ -14,13 +14,16 @@ If no arguments are passed, and an Edisonfile doesn't exist then the app will re
 | --f | string list | Fixtures to run | - | - |
 | --ft | integer | Threads to run fixtures across | 1 | - |
 | --i | string list | Include categories | - | - |
-| --tid | string | Unique test run ID | - | - |
 | --od | string | Output Directory | - | - |
 | --of | string | Output File name | ResultFile | - | - |
-| --ot | string | Output file Type | Json | Xml, Json, Txt, Csv, Html, Markdown, Dot, None |
+| --ot | string | File output type | Json | Xml, Json, Txt, Csv, Html, Markdown, Dot, None |
 | --t | string list | Tests to run | - | - |
 | --tt | integer | Threads to run tests across | 1 | - |
-| --url | string | URL to send test results | - | - |
+| --turl | string | URL to send test results | - | - |
+| --tid | string | Test run ID, this is used to help group multiple runs of the smae version together | - | - |
+| --tname | string | Unique test run name to better identify test runs for certain commits | TestRunId | - |
+| --tproj | string | Test run project type, such as website, service, etc. | - | - |
+| --tenv | string | Name of the environment the test run is occurring | Machine's Name | - |
 | --rft | boolean | Rerun failed tests | false | - |
 | --rt | integer | Rerun failure threshold | 100 | 0-100 |
 | --s | string | Suite of tests to run | - | - |

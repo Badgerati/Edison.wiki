@@ -8,6 +8,7 @@
     * **[Asserts](https://github.com/Badgerati/Edison/wiki/Framework-Asserts)**
     * **[Advanced](https://github.com/Badgerati/Edison/wiki/Framework-Advanced)**
   * **[Engine](https://github.com/Badgerati/Edison/wiki/Engine)**
+  * **[Test Result URL](https://github.com/Badgerati/Edison/wiki/Test-Result-URL)**
   * **Console**
     * **[Basics](https://github.com/Badgerati/Edison/wiki/Console-Basics)**
     * **[Arguments](https://github.com/Badgerati/Edison/wiki/Console-Arguments)**

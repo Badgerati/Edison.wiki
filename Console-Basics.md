@@ -67,7 +67,7 @@ Supported output types:
 
 By default all console output is in plain text, and all file output is in JSON format. However, Edison also supports XML and CSV formats for console and file output. Furthermore, Edison also supports the formats "Dot" and "None" for console output.
 
-* Dot format output a quick overview of test results to the console. Such as a "." for success, "F" for fail and "E" for error.
+* Dot format output is a quick overview of test results to the console. Such as a "." for success, "F" for fail and "E" for error.
 * None format just outputs nothing to the console, except for the last snippet of total tests run/failed etc.
 
 To pass in the console/file output type, use the flags `--cot` (Console Output Type) and `--ot` (Output Type). For example, setting the console output to be Dot notation but the file output is XML you would use:
