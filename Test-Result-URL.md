@@ -116,6 +116,49 @@ The request will have an `Action` value of `Result`, as well as the `SessionId` 
 }
 ```
 
+#### Test Result States
+The following values are valid `TestState`s that can be used in test result objects:
+
+```c#
+// general states (usually from tests)
+Success,
+Failure,
+Error,
+Inconclusive,
+Ignored,
+
+// setup states (if the fail occurred before the test in setup)
+// test logic was never run, becuase failure occurred before it could be attempted
+SetupError,
+SetupFailure,
+
+// teardown states (if the fail occurred after the test in teardown)
+// this generally means the test passed, but teardown failed
+TeardownError,
+TeardownFailure,
+
+// global setup states (if the setup logic before all fixtures fails)
+GlobalSetupError,
+GlobalSetupFailure,
+
+// global teardown states (if the teardown logic after all fixtures fails)
+// this error in general probably will never be used, as tests have already completed by this point
+GlobalTeardownError,
+GlobalTeardownFailure,
+
+// test fixture setup states (fail occurred before all tests in a fixture could be attempted)
+TestFixtureSetupError,
+TestFixtureSetupFailure,
+
+// test fixture teardown states (fail occurred after all tests in a fixture have been run)
+// like the global teardown states, this one will probably never be used
+TestFixtureTeardownError,
+TestFixtureTeardownFailure,
+
+// unknown (should never be used!)
+Unknown
+```
+
 ### Test Run Ended
 This will be a `POST` request to the endpoint to state that the test run has ended.
 The request will have an `Action` value of `End`, as well as the `SessionId` if one was passed back from the start callout.
